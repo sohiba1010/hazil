@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #0d0000;
+    color: #ff2a2a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    overflow: hidden;
+    transition: background-color 0.5s ease;
+}
+
+/* Miltillovchi qizil effekt */
+.danger-bg {
+    animation: pulseRed 1s infinite;
+}
+
+@keyframes pulseRed {
+    0% { background-color: #1a0000; }
+    50% { background-color: #4d0000; }
+    100% { background-color: #1a0000; }
+}
+
+.container {
+    max-width: 500px;
+    padding: 25px;
+    border: 3px solid #ff2a2a;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.85);
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.6);
+    margin: 15px;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.warning-text {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.timer {
+    font-size: 70px;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #ffffff;
+    text-shadow: 0 0 15px #ff0000;
+}
+
+.fake-logs {
+    font-size: 13px;
+    color: #00ff41;
+    text-align: left;
+    background: #000;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 15px;
+    border: 1px solid #333;
+}
+
+/* Final (Hazil) ekrani */
+.prank-screen {
+    display: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background: #ffffff;
+    border-color: #ff69b4;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.prank-screen img {
+    width: 220px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.prank-screen h2 {
+    color: #e91e63;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.prank-screen p {
+    font-size: 18px;
+    color: #222;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.buttons {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+#yesBtn {
+    background-color: #28a745;
+    color: white;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+}
+
+#yesBtn:hover {
+    transform: scale(1.08);
+}
+
+#noBtn {
+    background-color: #dc3545;
+    color: white;
+    position: relative;
+}
